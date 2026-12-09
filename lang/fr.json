@@ -1,0 +1,4 @@
+{
+    "{0} Aucun produit|{1} :count produit|[2,*] :count produits": "{0} Aucun produit|{1} :count produit|[2,*] :count produits",
+    "{1} :count article dans votre panier|[2,*] :count articles dans votre panier": "{1} :count article dans votre panier|[2,*] :count articles dans votre panier"
+}
